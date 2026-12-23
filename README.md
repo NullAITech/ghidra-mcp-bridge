@@ -19,7 +19,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/ghidra-mcp-bridge.git
+git clone https://github.com/NullAITech/ghidra-mcp-bridge.git
 cd ghidra-mcp-bridge
 
 # Start the loopback workstation on http://127.0.0.1:8131
